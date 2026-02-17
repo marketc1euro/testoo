@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_956" data-name="Ellipse 956" cx="25" cy="25" r="25" transform="translate(-14486 -436)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_3630" data-name="Groupe 3630" transform="translate(14436 436)">
+    <circle id="Ellipse_955" data-name="Ellipse 955" cx="25" cy="25" r="25" transform="translate(-14436 -436)" fill="#012596"/>
+    <g id="Groupe_de_masques_88" data-name="Groupe de masques 88" transform="translate(50)" clip-path="url(#clip-path)">
+      <g id="fa89ef11378f5ec31ed03d47aa5d96f9" transform="translate(-14486.63 -429.667)">
+        <path id="Tracé_6566" data-name="Tracé 6566" d="M11.68,26.667H26.815v25H11.68ZM13.347,15h11.8V26.667h-11.8Z" fill="#6db4db"/>
+        <path id="Tracé_6567" data-name="Tracé 6567" d="M15.013,7.5c0-2.007,2.667-5.833,4.233-5.833S23.48,5.533,23.48,7.5V15H15.013Z" fill="#ff5855"/>
+        <path id="Tracé_6568" data-name="Tracé 6568" d="M11.68,26.667v25h2.5v-25h-2.5Z" fill="#7fd3ff"/>
+        <path id="Tracé_6569" data-name="Tracé 6569" d="M24.283,26.667v25h2.5v-25Z" transform="translate(-0.837)" fill="#62a1c4"/>
+        <path id="Tracé_6570" data-name="Tracé 6570" d="M15.847,15V26.667h1.667V15Z" fill="#7fd3ff"/>
+        <path id="Tracé_6571" data-name="Tracé 6571" d="M23.482,15V26.667h1.667V15Z" transform="translate(-0.762)" fill="#62a1c4"/>
+        <path id="Tracé_6572" data-name="Tracé 6572" d="M17.513,6.355c0-.753,1.05-2.188,1.667-2.188s1.667,1.45,1.667,2.188V9.167H17.513Z" transform="translate(-0.399)" fill="#ff7a6c"/>
+        <path id="Tracé_6573" data-name="Tracé 6573" d="M23.472,14.112v.867H15.037v-.867Z" fill="#e44f4c"/>
+        <path id="Tracé_6574" data-name="Tracé 6574" d="M31.68,36.667h11.8v15H31.68Z" transform="translate(-1.945 -5)" fill="#6db4db"/>
+        <path id="Tracé_6575" data-name="Tracé 6575" d="M34.18,36.667v15h1.667v-15Z" transform="translate(-1.452)" fill="#7fd3ff"/>
+        <path id="Tracé_6576" data-name="Tracé 6576" d="M39.972,36.667v15h1.565v-15ZM25.859,26.653H11.667V28.32H25.859ZM24.287,14.96H13.239V15.9H24.287V14.96Z" transform="translate(0)" fill="#62a1c4"/>
+      </g>
+    </g>
+  </g>
+</svg>

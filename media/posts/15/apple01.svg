@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_3309" data-name="Rectangle 3309" width="12" height="14" transform="translate(-11665 15686)" fill="#696eff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_3568" data-name="Groupe 3568" transform="translate(11610 -15463)">
+    <g id="Ellipse_911" data-name="Ellipse 911" transform="translate(-11610 15463)" fill="rgba(255,255,255,0)" stroke="#5e1bdd" stroke-width="1">
+      <circle cx="16" cy="16" r="16" stroke="none"/>
+      <circle cx="16" cy="16" r="15.5" fill="none"/>
+    </g>
+    <g id="Groupe_de_masques_49" data-name="Groupe de masques 49" transform="translate(65 -215)" clip-path="url(#clip-path)">
+      <path id="bdcdd5a2a73e4b0e9334081f5e61c648" d="M10.285,14.148a2.9,2.9,0,0,1-1.1-.285,2.32,2.32,0,0,0-.832-.234,2.3,2.3,0,0,0-.78.221,3.1,3.1,0,0,1-1.144.292,2.358,2.358,0,0,1-1.888-1.3c-.024-.037-2.4-3.815-1.245-6.62C3.932,4.683,4.842,3.9,6.005,3.9a4.732,4.732,0,0,1,1.635.377,2.526,2.526,0,0,0,.622.182,2.209,2.209,0,0,0,.643-.2,4.151,4.151,0,0,1,1.553-.378,3.154,3.154,0,0,1,2.423,1.339.315.315,0,0,1,.069.228.306.306,0,0,1-.11.208,2.739,2.739,0,0,0-1.2,2.161,2.812,2.812,0,0,0,1.519,2.449.306.306,0,0,1,.1.37C12.263,13.065,11.345,14.148,10.285,14.148Zm-2-10.413a1.555,1.555,0,0,1-.2-.013.285.285,0,0,1-.238-.281A3.157,3.157,0,0,1,10.466.149a.279.279,0,0,1,.293.241,3,3,0,0,1-.646,2.289A2.444,2.444,0,0,1,8.288,3.735Z" transform="translate(-11667.137 15685.853)" fill="#696eff"/>
+    </g>
+  </g>
+</svg>

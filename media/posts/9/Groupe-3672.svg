@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_954" data-name="Ellipse 954" cx="19" cy="19" r="19" transform="translate(-14526 -421)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_3672" data-name="Groupe 3672" transform="translate(14467 436)">
+    <path id="Tracé_6694" data-name="Tracé 6694" d="M25,0A25,25,0,1,1,0,25,25,25,0,0,1,25,0Z" transform="translate(-14467 -436)" fill="#8968aa"/>
+    <g id="Groupe_de_masques_89" data-name="Groupe de masques 89" transform="translate(67 -9)" clip-path="url(#clip-path)">
+      <g id="a2ab979f287028dbf444b08f49024b5c" transform="translate(-14526 -418.668)">
+        <path id="Tracé_6577" data-name="Tracé 6577" d="M40.379,13.755,29.745,7.575l.046,14.53,10.634,6.18Z" transform="translate(-7.93 -4.942)" fill="#3d3d3d"/>
+        <path id="Tracé_6578" data-name="Tracé 6578" d="M44.836,14.233l.039,15.027-1.09.623-.04-15.65Z" transform="translate(-11.29 -6.54)" fill="#4f4d4d"/>
+        <path id="Tracé_6579" data-name="Tracé 6579" d="M34.1,29.244l-3.228-1.876L14.882,36.6l3.228,1.876Z" transform="translate(-4.363 -9.692)" fill="#cc673a"/>
+        <path id="Tracé_6580" data-name="Tracé 6580" d="M19.13,39.07l15.992-9.233v.708L19.129,39.777Z" transform="translate(-5.383 -10.285)" fill="#b8512b"/>
+        <path id="Tracé_6581" data-name="Tracé 6581" d="M16.846,24.118,3.74,21.861,3.786,34.09l13.106,7.616Z" transform="translate(-1.689 -8.371)" fill="#3d3d3d"/>
+        <path id="Tracé_6582" data-name="Tracé 6582" d="M22.074,24.011l.042,17.595-1.085.616-.046-17.588Z" transform="translate(-5.828 -8.887)" fill="#4f4d4d"/>
+        <path id="Tracé_6583" data-name="Tracé 6583" d="M39.042,13.508l-16.17-9.4-21.83,12.6,16.17,9.4Z" transform="translate(-1.042 -4.11)" fill="#cc673a"/>
+        <path id="Tracé_6584" data-name="Tracé 6584" d="M17.211,30.091l-16.17-9.4,0,1.1,16.17,9.4Z" transform="translate(-1.042 -8.09)" fill="#9f3e22"/>
+        <path id="Tracé_6585" data-name="Tracé 6585" d="M22.317,29.078l21.83-12.6,0,1.1-21.83,12.6Z" transform="translate(-6.147 -7.078)" fill="#b8512b"/>
+        <g id="Groupe_3631" data-name="Groupe 3631" transform="translate(7.835 8.383)">
+          <path id="Tracé_6586" data-name="Tracé 6586" d="M17.7,24.983l8.52-4.752v.533L17.7,25.681l-6.086-3.55a.528.528,0,0,1-.262-.454l0-.4Z" transform="translate(-11.351 -16.362)" fill="#3d3d3d"/>
+          <path id="Tracé_6587" data-name="Tracé 6587" d="M11.351,20.058,17.081,23.4a1.135,1.135,0,0,0,1.031,0L25.6,19.081a.315.315,0,0,0,0-.6l-5.729-3.344Z" transform="translate(-11.351 -15.141)" fill="#686868"/>
+        </g>
+        <path id="Tracé_6588" data-name="Tracé 6588" d="M16.155,19.042l1.985-1.147a.623.623,0,0,1,.627,0l.715.42c.1.054.1.144,0,.2l-2.5,1.443-.83-.487A.249.249,0,0,1,16.155,19.042Z" transform="translate(-4.639 -7.399)" fill="#969595"/>
+        <g id="Groupe_3632" data-name="Groupe 3632" transform="translate(17.641 9.79)">
+          <path id="Tracé_6589" data-name="Tracé 6589" d="M24.253,17.461v.2l.614.357v-.2Z" transform="translate(-24.253 -17.104)" fill="#929393"/>
+          <path id="Tracé_6590" data-name="Tracé 6590" d="M25.06,17.818v.2l.618-.357v-.2Z" transform="translate(-24.447 -17.104)" fill="#4e4f50"/>
+          <path id="Tracé_6591" data-name="Tracé 6591" d="M24.253,17.349l.614.356.617-.356-.614-.357Z" transform="translate(-24.253 -16.992)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3633" data-name="Groupe 3633" transform="translate(16.74 10.311)">
+          <path id="Tracé_6592" data-name="Tracé 6592" d="M23.068,18.145v.2l.614.356v-.2Z" transform="translate(-23.068 -17.789)" fill="#929393"/>
+          <path id="Tracé_6593" data-name="Tracé 6593" d="M23.876,18.5v.2l.617-.355v-.2Z" transform="translate(-23.262 -17.79)" fill="#4e4f50"/>
+          <path id="Tracé_6594" data-name="Tracé 6594" d="M23.068,18.033l.614.357.616-.355-.614-.357Z" transform="translate(-23.068 -17.677)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3634" data-name="Groupe 3634" transform="translate(18.459 12.363)">
+          <path id="Tracé_6595" data-name="Tracé 6595" d="M25.33,20.848v.2l.614.357v-.2Z" transform="translate(-25.33 -20.491)" fill="#929393"/>
+          <path id="Tracé_6596" data-name="Tracé 6596" d="M26.139,21.2v.2l.618-.357v-.2Z" transform="translate(-25.524 -20.491)" fill="#4e4f50"/>
+          <path id="Tracé_6597" data-name="Tracé 6597" d="M25.33,20.735l.614.356.617-.356-.614-.357Z" transform="translate(-25.33 -20.378)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3635" data-name="Groupe 3635" transform="translate(17.558 12.884)">
+          <path id="Tracé_6598" data-name="Tracé 6598" d="M24.144,21.533v.2l.614.356v-.2Z" transform="translate(-24.144 -21.176)" fill="#929393"/>
+          <path id="Tracé_6599" data-name="Tracé 6599" d="M24.952,21.89v.2l.618-.356v-.2Z" transform="translate(-24.338 -21.176)" fill="#4e4f50"/>
+          <path id="Tracé_6600" data-name="Tracé 6600" d="M24.144,21.421l.614.356.617-.356-.614-.357Z" transform="translate(-24.144 -21.064)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3636" data-name="Groupe 3636" transform="translate(18.515 10.298)">
+          <path id="Tracé_6601" data-name="Tracé 6601" d="M25.4,18.13v.2l.614.357v-.2Z" transform="translate(-25.403 -17.773)" fill="#929393"/>
+          <path id="Tracé_6602" data-name="Tracé 6602" d="M26.211,18.486v.2l.618-.357v-.2Z" transform="translate(-25.597 -17.773)" fill="#4e4f50"/>
+          <path id="Tracé_6603" data-name="Tracé 6603" d="M25.4,18.017l.614.356.617-.356-.614-.357Z" transform="translate(-25.403 -17.66)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3637" data-name="Groupe 3637" transform="translate(17.615 10.819)">
+          <path id="Tracé_6604" data-name="Tracé 6604" d="M24.219,18.814v.2l.614.356v-.2Z" transform="translate(-24.219 -18.458)" fill="#929393"/>
+          <path id="Tracé_6605" data-name="Tracé 6605" d="M25.026,19.171v.2l.617-.355v-.2Z" transform="translate(-24.413 -18.459)" fill="#4e4f50"/>
+          <path id="Tracé_6606" data-name="Tracé 6606" d="M24.219,18.7l.614.357.617-.355-.614-.357Z" transform="translate(-24.219 -18.346)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3638" data-name="Groupe 3638" transform="translate(16.713 11.339)">
+          <path id="Tracé_6607" data-name="Tracé 6607" d="M23.032,19.5v.2l.614.356v-.2Z" transform="translate(-23.032 -19.143)" fill="#929393"/>
+          <path id="Tracé_6608" data-name="Tracé 6608" d="M23.84,19.856v.2l.618-.356v-.2Z" transform="translate(-23.226 -19.143)" fill="#4e4f50"/>
+          <path id="Tracé_6609" data-name="Tracé 6609" d="M23.032,19.386l.614.357.618-.357-.614-.356Z" transform="translate(-23.032 -19.03)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3639" data-name="Groupe 3639" transform="translate(15.81 11.859)">
+          <path id="Tracé_6610" data-name="Tracé 6610" d="M21.845,20.184v.2l.614.357v-.2Z" transform="translate(-21.845 -19.827)" fill="#929393"/>
+          <path id="Tracé_6611" data-name="Tracé 6611" d="M22.653,20.541v.2l.618-.357v-.2Z" transform="translate(-22.039 -19.827)" fill="#4e4f50"/>
+          <path id="Tracé_6612" data-name="Tracé 6612" d="M21.845,20.072l.614.357.618-.357-.614-.357Z" transform="translate(-21.845 -19.715)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3640" data-name="Groupe 3640" transform="translate(19.388 10.805)">
+          <path id="Tracé_6613" data-name="Tracé 6613" d="M26.552,18.8V19l.614.357v-.2Z" transform="translate(-26.552 -18.441)" fill="#929393"/>
+          <path id="Tracé_6614" data-name="Tracé 6614" d="M27.359,19.154v.2L27.978,19v-.2Z" transform="translate(-26.746 -18.441)" fill="#4e4f50"/>
+          <path id="Tracé_6615" data-name="Tracé 6615" d="M26.552,18.685l.614.356.618-.356-.614-.357Z" transform="translate(-26.552 -18.328)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3641" data-name="Groupe 3641" transform="translate(18.488 11.326)">
+          <path id="Tracé_6616" data-name="Tracé 6616" d="M25.368,19.481v.2l.614.356v-.2Z" transform="translate(-25.368 -19.126)" fill="#929393"/>
+          <path id="Tracé_6617" data-name="Tracé 6617" d="M26.175,19.839v.2l.616-.355v-.2Z" transform="translate(-25.561 -19.126)" fill="#4e4f50"/>
+          <path id="Tracé_6618" data-name="Tracé 6618" d="M25.368,19.369l.614.357.616-.356-.614-.356Z" transform="translate(-25.368 -19.014)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3642" data-name="Groupe 3642" transform="translate(17.585 11.846)">
+          <path id="Tracé_6619" data-name="Tracé 6619" d="M24.18,20.167v.2l.614.357v-.2Z" transform="translate(-24.18 -19.81)" fill="#929393"/>
+          <path id="Tracé_6620" data-name="Tracé 6620" d="M24.989,20.524v.2l.618-.357v-.2Z" transform="translate(-24.374 -19.81)" fill="#4e4f50"/>
+          <path id="Tracé_6621" data-name="Tracé 6621" d="M24.18,20.054l.614.357.617-.357L24.8,19.7Z" transform="translate(-24.18 -19.698)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3643" data-name="Groupe 3643" transform="translate(16.684 12.367)">
+          <path id="Tracé_6622" data-name="Tracé 6622" d="M22.994,20.852v.2l.614.357v-.2Z" transform="translate(-22.994 -20.495)" fill="#929393"/>
+          <path id="Tracé_6623" data-name="Tracé 6623" d="M23.8,21.208v.2l.618-.357v-.2Z" transform="translate(-23.187 -20.495)" fill="#4e4f50"/>
+          <path id="Tracé_6624" data-name="Tracé 6624" d="M22.994,20.739l.614.356.618-.356-.614-.357Z" transform="translate(-22.994 -20.382)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3644" data-name="Groupe 3644" transform="translate(16.657 13.404)">
+          <path id="Tracé_6625" data-name="Tracé 6625" d="M22.959,22.217v.2l.614.356v-.2Z" transform="translate(-22.959 -21.86)" fill="#929393"/>
+          <path id="Tracé_6626" data-name="Tracé 6626" d="M23.767,22.574v.2l.618-.356v-.2Z" transform="translate(-23.153 -21.86)" fill="#4e4f50"/>
+          <path id="Tracé_6627" data-name="Tracé 6627" d="M22.959,22.1l.614.357.618-.357-.614-.356Z" transform="translate(-22.959 -21.748)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3645" data-name="Groupe 3645" transform="translate(14.91 12.379)">
+          <path id="Tracé_6628" data-name="Tracé 6628" d="M20.66,20.869v.2l.614.357v-.2Z" transform="translate(-20.66 -20.512)" fill="#929393"/>
+          <path id="Tracé_6629" data-name="Tracé 6629" d="M21.468,21.225v.2l.618-.357v-.2Z" transform="translate(-20.854 -20.512)" fill="#4e4f50"/>
+          <path id="Tracé_6630" data-name="Tracé 6630" d="M20.66,20.756l.614.356.618-.356-.614-.357Z" transform="translate(-20.66 -20.399)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3646" data-name="Groupe 3646" transform="translate(15.783 12.887)">
+          <path id="Tracé_6631" data-name="Tracé 6631" d="M21.809,21.535v.2l.614.356v-.2Z" transform="translate(-21.809 -21.179)" fill="#929393"/>
+          <path id="Tracé_6632" data-name="Tracé 6632" d="M22.617,21.892v.2l.618-.356v-.2Z" transform="translate(-22.003 -21.179)" fill="#4e4f50"/>
+          <path id="Tracé_6633" data-name="Tracé 6633" d="M21.809,21.423l.614.357.618-.357-.614-.356Z" transform="translate(-21.809 -21.067)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3647" data-name="Groupe 3647" transform="translate(15.756 13.925)">
+          <path id="Tracé_6634" data-name="Tracé 6634" d="M21.773,22.9v.2l.614.357v-.2Z" transform="translate(-21.773 -22.545)" fill="#929393"/>
+          <path id="Tracé_6635" data-name="Tracé 6635" d="M22.58,23.259v.2L23.2,23.1v-.2Z" transform="translate(-21.967 -22.545)" fill="#4e4f50"/>
+          <path id="Tracé_6636" data-name="Tracé 6636" d="M21.773,22.789l.614.357L23,22.789l-.614-.357Z" transform="translate(-21.773 -22.432)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3648" data-name="Groupe 3648" transform="translate(13.133 10.828)">
+          <path id="Tracé_6637" data-name="Tracé 6637" d="M18.322,20.882v.2l.614.357v-.2Z" transform="translate(-18.322 -18.964)" fill="#929393"/>
+          <path id="Tracé_6638" data-name="Tracé 6638" d="M19.13,20.745v.2l3.323-1.918v-.2Z" transform="translate(-18.516 -18.471)" fill="#4e4f50"/>
+          <path id="Tracé_6639" data-name="Tracé 6639" d="M18.322,20.277l.614.356,3.322-1.918-.614-.356Z" transform="translate(-18.322 -18.358)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3649" data-name="Groupe 3649" transform="translate(14.009 12.9)">
+          <path id="Tracé_6640" data-name="Tracé 6640" d="M19.474,21.554v.2l.614.356v-.2Z" transform="translate(-19.474 -21.197)" fill="#929393"/>
+          <path id="Tracé_6641" data-name="Tracé 6641" d="M20.281,21.91v.2l.618-.356v-.2Z" transform="translate(-19.668 -21.197)" fill="#4e4f50"/>
+          <path id="Tracé_6642" data-name="Tracé 6642" d="M19.474,21.441l.614.356.618-.356-.614-.357Z" transform="translate(-19.474 -21.084)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3650" data-name="Groupe 3650" transform="translate(14.881 13.408)">
+          <path id="Tracé_6643" data-name="Tracé 6643" d="M20.622,22.221v.2l.614.356v-.2Z" transform="translate(-20.622 -21.865)" fill="#929393"/>
+          <path id="Tracé_6644" data-name="Tracé 6644" d="M21.43,22.578v.2l.618-.356v-.2Z" transform="translate(-20.816 -21.865)" fill="#4e4f50"/>
+          <path id="Tracé_6645" data-name="Tracé 6645" d="M20.622,22.108l.614.357.617-.357-.614-.356Z" transform="translate(-20.622 -21.752)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3651" data-name="Groupe 3651" transform="translate(20.263 11.314)">
+          <path id="Tracé_6646" data-name="Tracé 6646" d="M27.7,19.467v.2l.614.357v-.2Z" transform="translate(-27.703 -19.11)" fill="#929393"/>
+          <path id="Tracé_6647" data-name="Tracé 6647" d="M28.51,19.823v.2l.618-.357v-.2Z" transform="translate(-27.897 -19.11)" fill="#4e4f50"/>
+          <path id="Tracé_6648" data-name="Tracé 6648" d="M27.7,19.354l.614.356.618-.356L28.321,19Z" transform="translate(-27.703 -18.997)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3652" data-name="Groupe 3652" transform="translate(19.362 11.835)">
+          <path id="Tracé_6649" data-name="Tracé 6649" d="M26.518,20.15v.2l.614.356v-.2Z" transform="translate(-26.518 -19.795)" fill="#929393"/>
+          <path id="Tracé_6650" data-name="Tracé 6650" d="M27.326,20.507v.2l.617-.355v-.2Z" transform="translate(-26.712 -19.795)" fill="#4e4f50"/>
+          <path id="Tracé_6651" data-name="Tracé 6651" d="M26.518,20.038l.614.357.616-.356-.614-.356Z" transform="translate(-26.518 -19.682)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3653" data-name="Groupe 3653" transform="translate(12.232 12.913)">
+          <path id="Tracé_6652" data-name="Tracé 6652" d="M17.136,21.57v.2l.614.356v-.2Z" transform="translate(-17.136 -21.214)" fill="#929393"/>
+          <path id="Tracé_6653" data-name="Tracé 6653" d="M17.944,21.927v.2l.618-.356v-.2Z" transform="translate(-17.33 -21.214)" fill="#4e4f50"/>
+          <path id="Tracé_6654" data-name="Tracé 6654" d="M17.136,21.457l.614.357.617-.357-.614-.356Z" transform="translate(-17.136 -21.101)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3654" data-name="Groupe 3654" transform="translate(10.429 13.432)">
+          <path id="Tracé_6655" data-name="Tracé 6655" d="M14.765,22.94v.2l.614.357v-.2Z" transform="translate(-14.765 -22.062)" fill="#929393"/>
+          <path id="Tracé_6656" data-name="Tracé 6656" d="M15.572,23.131v.2l1.52-.878v-.2Z" transform="translate(-14.958 -21.897)" fill="#4e4f50"/>
+          <path id="Tracé_6657" data-name="Tracé 6657" d="M14.765,22.662l.614.356,1.52-.877-.614-.357Z" transform="translate(-14.765 -21.784)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3655" data-name="Groupe 3655" transform="translate(13.106 13.421)">
+          <path id="Tracé_6658" data-name="Tracé 6658" d="M18.286,22.239v.2l.614.356v-.2Z" transform="translate(-18.286 -21.882)" fill="#929393"/>
+          <path id="Tracé_6659" data-name="Tracé 6659" d="M19.095,22.6v.2l.618-.356v-.2Z" transform="translate(-18.48 -21.882)" fill="#4e4f50"/>
+          <path id="Tracé_6660" data-name="Tracé 6660" d="M18.286,22.126l.614.357.617-.357L18.9,21.77Z" transform="translate(-18.286 -21.77)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3656" data-name="Groupe 3656" transform="translate(12.206 13.94)">
+          <path id="Tracé_6661" data-name="Tracé 6661" d="M17.1,22.923v.2l.614.357v-.2Z" transform="translate(-17.102 -22.566)" fill="#929393"/>
+          <path id="Tracé_6662" data-name="Tracé 6662" d="M17.909,23.279v.2l.618-.357v-.2Z" transform="translate(-17.296 -22.566)" fill="#4e4f50"/>
+          <path id="Tracé_6663" data-name="Tracé 6663" d="M17.1,22.81l.614.356.618-.356-.614-.357Z" transform="translate(-17.102 -22.453)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3657" data-name="Groupe 3657" transform="translate(11.304 14.461)">
+          <path id="Tracé_6664" data-name="Tracé 6664" d="M15.916,23.608v.2l.614.357v-.2Z" transform="translate(-15.916 -23.251)" fill="#929393"/>
+          <path id="Tracé_6665" data-name="Tracé 6665" d="M16.723,23.965v.2l.618-.357v-.2Z" transform="translate(-16.109 -23.251)" fill="#4e4f50"/>
+          <path id="Tracé_6666" data-name="Tracé 6666" d="M15.916,23.5l.614.356.617-.356-.614-.357Z" transform="translate(-15.916 -23.139)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3658" data-name="Groupe 3658" transform="translate(13.979 13.928)">
+          <path id="Tracé_6667" data-name="Tracé 6667" d="M19.435,22.906v.2l.614.357v-.2Z" transform="translate(-19.435 -22.549)" fill="#929393"/>
+          <path id="Tracé_6668" data-name="Tracé 6668" d="M20.243,23.263v.2l.618-.357v-.2Z" transform="translate(-19.629 -22.549)" fill="#4e4f50"/>
+          <path id="Tracé_6669" data-name="Tracé 6669" d="M19.435,22.793l.614.357.618-.357-.614-.357Z" transform="translate(-19.435 -22.436)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3659" data-name="Groupe 3659" transform="translate(13.079 14.448)">
+          <path id="Tracé_6670" data-name="Tracé 6670" d="M18.251,23.591v.2l.614.357v-.2Z" transform="translate(-18.251 -23.234)" fill="#929393"/>
+          <path id="Tracé_6671" data-name="Tracé 6671" d="M19.058,23.947v.2l.618-.357v-.2Z" transform="translate(-18.445 -23.234)" fill="#4e4f50"/>
+          <path id="Tracé_6672" data-name="Tracé 6672" d="M18.251,23.478l.614.356.618-.356-.614-.357Z" transform="translate(-18.251 -23.121)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3660" data-name="Groupe 3660" transform="translate(12.177 14.969)">
+          <path id="Tracé_6673" data-name="Tracé 6673" d="M17.064,24.276v.2l.614.356v-.2Z" transform="translate(-17.064 -23.919)" fill="#929393"/>
+          <path id="Tracé_6674" data-name="Tracé 6674" d="M17.872,24.632v.2l.618-.356v-.2Z" transform="translate(-17.258 -23.919)" fill="#4e4f50"/>
+          <path id="Tracé_6675" data-name="Tracé 6675" d="M17.064,24.163l.614.356.618-.356-.614-.357Z" transform="translate(-17.064 -23.806)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3661" data-name="Groupe 3661" transform="translate(14.854 14.436)">
+          <path id="Tracé_6676" data-name="Tracé 6676" d="M20.586,23.575v.2l.614.357v-.2Z" transform="translate(-20.586 -23.218)" fill="#929393"/>
+          <path id="Tracé_6677" data-name="Tracé 6677" d="M21.394,23.932v.2l.618-.357v-.2Z" transform="translate(-20.78 -23.218)" fill="#4e4f50"/>
+          <path id="Tracé_6678" data-name="Tracé 6678" d="M20.586,23.462l.614.357.618-.357-.614-.357Z" transform="translate(-20.586 -23.105)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3662" data-name="Groupe 3662" transform="translate(13.953 14.956)">
+          <path id="Tracé_6679" data-name="Tracé 6679" d="M19.4,24.259v.2l.614.357v-.2Z" transform="translate(-19.401 -23.902)" fill="#929393"/>
+          <path id="Tracé_6680" data-name="Tracé 6680" d="M20.209,24.616v.2l.618-.357v-.2Z" transform="translate(-19.595 -23.902)" fill="#4e4f50"/>
+          <path id="Tracé_6681" data-name="Tracé 6681" d="M19.4,24.147l.614.356.617-.356-.614-.357Z" transform="translate(-19.401 -23.79)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3663" data-name="Groupe 3663" transform="translate(13.051 15.477)">
+          <path id="Tracé_6682" data-name="Tracé 6682" d="M18.215,24.944v.2l.614.356v-.2Z" transform="translate(-18.215 -24.588)" fill="#929393"/>
+          <path id="Tracé_6683" data-name="Tracé 6683" d="M19.022,25.3v.2l.618-.356v-.2Z" transform="translate(-18.408 -24.588)" fill="#4e4f50"/>
+          <path id="Tracé_6684" data-name="Tracé 6684" d="M18.215,24.831l.614.357.618-.357-.614-.356Z" transform="translate(-18.215 -24.475)" fill="#d7d7d7"/>
+        </g>
+        <g id="Groupe_3665" data-name="Groupe 3665" transform="translate(8.683 5.05)">
+          <g id="Groupe_3664" data-name="Groupe 3664">
+            <path id="Tracé_6685" data-name="Tracé 6685" d="M26.506,17.734l-5-6.826a.445.445,0,0,0-.147-.129.136.136,0,0,0-.13-.011l-8.463,5a.136.136,0,0,1,.13.011.445.445,0,0,1,.147.129l5,6.659c.088.117.105.24.04.279l8.463-4.837C26.611,17.974,26.594,17.85,26.506,17.734Z" transform="translate(-12.538 -10.755)" fill="#929393"/>
+            <path id="Tracé_6686" data-name="Tracé 6686" d="M12.821,17.363a.444.444,0,0,1,.147.129l5,6.659c.089.118.106.242.038.28l-.182.108a.144.144,0,0,1-.132-.013.438.438,0,0,1-.146-.127l-5.007-6.662c-.086-.115-.1-.24-.038-.28l.184-.106A.136.136,0,0,1,12.821,17.363Z" transform="translate(-12.467 -12.335)" fill="#3d3d3d"/>
+          </g>
+        </g>
+        <path id="Tracé_6687" data-name="Tracé 6687" d="M22.273,17.451a.768.768,0,0,0-.988.782,1.338,1.338,0,0,0,.979,1.252.769.769,0,0,0,.99-.782A1.34,1.34,0,0,0,22.273,17.451Z" transform="translate(-5.9 -7.306)" fill="#b0afb0"/>
+        <g id="Groupe_3666" data-name="Groupe 3666" transform="translate(20.692 4.814)">
+          <path id="Tracé_6688" data-name="Tracé 6688" d="M33.526,15.568l-5.258-3.056,3.583-2.068L37.108,13.5Z" transform="translate(-28.268 -10.445)" fill="#a2ddf4"/>
+        </g>
+        <g id="Groupe_3667" data-name="Groupe 3667" transform="translate(25.764 7.344)">
+          <path id="Tracé_6689" data-name="Tracé 6689" d="M38.524,13.774l0,.418L34.943,16.26l0-.418Z" transform="translate(-34.942 -13.774)" fill="#fff"/>
+        </g>
+        <g id="Groupe_3668" data-name="Groupe 3668" transform="translate(20.57 4.129)">
+          <path id="Tracé_6690" data-name="Tracé 6690" d="M33.365,14.738l-5.257-3.056,3.7-2.138L37.068,12.6Z" transform="translate(-28.107 -9.544)" fill="#a2ddf4"/>
+        </g>
+        <g id="Groupe_3669" data-name="Groupe 3669" transform="translate(24.912 6.726)">
+          <path id="Tracé_6691" data-name="Tracé 6691" d="M34.916,14.491l-1.095-.636,1.549-.895,1.094.637Z" transform="translate(-33.821 -12.96)" fill="#fff"/>
+        </g>
+        <g id="Groupe_3670" data-name="Groupe 3670" transform="translate(20.57 6.268)">
+          <path id="Tracé_6692" data-name="Tracé 6692" d="M33.367,16.236l-5.258-3.056,0-.823,5.257,3.056Z" transform="translate(-28.107 -12.357)" fill="#55b8e8"/>
+        </g>
+        <g id="Groupe_3671" data-name="Groupe 3671" transform="translate(25.827 7.185)">
+          <path id="Tracé_6693" data-name="Tracé 6693" d="M38.728,13.565v.167L35.147,15.8v.517l3.582-2.069v.139l-3.7,2.138,0-.823Z" transform="translate(-35.025 -13.565)" fill="#14a0db"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

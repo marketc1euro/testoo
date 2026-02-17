@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="47.5" height="47.5" viewBox="0 0 47.5 47.5">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Tracé_6438" data-name="Tracé 6438" d="M0-47.5H47.5V0H0Z"/>
+    </clipPath>
+  </defs>
+  <g id="_72be2bd25175831a525f77a940a0f812" data-name="72be2bd25175831a525f77a940a0f812" transform="translate(0 47.5)" clip-path="url(#clip-path)">
+    <path id="Tracé_6436" data-name="Tracé 6436" d="M0,0A5,5,0,0,1-5,5H-40a5,5,0,0,1-5-5V-35a5,5,0,0,1,5-5H-5a5,5,0,0,1,5,5Z" transform="translate(46.25 -6.25)" fill="#2a9317"/>
+    <path id="Tracé_6437" data-name="Tracé 6437" d="M0,0H-.078L-5.31,10.813H0ZM-9.34,15.929a2.436,2.436,0,0,1-2.714-2.286,2.93,2.93,0,0,1,.544-1.705L-2.829-3.8A3.941,3.941,0,0,1,1.124-6.046c2.249,0,4.457,1.435,4.457,4.961v11.9h.66a2.563,2.563,0,1,1,0,5.116h-.66v3.295c0,2.054-.814,3.022-2.79,3.022S0,21.278,0,19.224v-3.3H-9.34Z" transform="translate(24.053 -32.014)" fill="#fff"/>
+  </g>
+</svg>

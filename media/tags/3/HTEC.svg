@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330" height="130" viewBox="0 0 330 130">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_3261" data-name="Rectangle 3261" width="72" height="60" transform="translate(-16871.953 4341)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <ellipse id="Ellipse_875" data-name="Ellipse 875" cx="29.704" cy="29.846" rx="29.704" ry="29.846" fill="#72aae2"/>
+    </clipPath>
+  </defs>
+  <g id="Groupe_3510" data-name="Groupe 3510" transform="translate(17033 -4303)">
+    <rect id="Rectangle_3249" data-name="Rectangle 3249" width="330" height="130" transform="translate(-17033 4303)" fill="#1300a5"/>
+    <g id="Groupe_de_masques_37" data-name="Groupe de masques 37" transform="translate(-32.047 -3)" clip-path="url(#clip-path)">
+      <g id="_4a907d11ea1d68520a888fd1fbf5ecf5" data-name="4a907d11ea1d68520a888fd1fbf5ecf5" transform="translate(-16865.682 4341)">
+        <ellipse id="Ellipse_861" data-name="Ellipse 861" cx="29.704" cy="29.846" rx="29.704" ry="29.846" fill="#e9eef4"/>
+        <g id="Groupe_3509" data-name="Groupe 3509" clip-path="url(#clip-path-2)">
+          <rect id="Rectangle_3262" data-name="Rectangle 3262" width="2.596" height="10.433" rx="1.027" transform="translate(12.067 47.393)" fill="#c28a94"/>
+          <path id="Tracé_5853" data-name="Tracé 5853" d="M19.658,739.781h57.11a9.088,9.088,0,0,1,9.086,9.129V884.545a9.088,9.088,0,0,1-9.086,9.129H19.658a9.088,9.088,0,0,1-9.086-9.129V748.911a9.088,9.088,0,0,1,9.086-9.129Z" transform="translate(2.791 -722.06)" fill="#d99da7"/>
+          <path id="Tracé_5854" data-name="Tracé 5854" d="M20.309,741.322a7.14,7.14,0,0,0-7.139,7.172V751.1h-2.6v2.608h3.894a1.3,1.3,0,0,0,1.3-1.3v-3.913a4.543,4.543,0,0,1,4.543-4.565H76.121a4.543,4.543,0,0,1,4.543,4.565v3.912a1.3,1.3,0,0,0,1.3,1.3h3.894V751.1h-2.6v-2.609a7.14,7.14,0,0,0-7.138-7.172Z" transform="translate(2.791 -721.644)" fill="#f1f2f4"/>
+          <rect id="Rectangle_3263" data-name="Rectangle 3263" width="16.887" height="8.32" rx="3.275" transform="translate(20.496 24.613)" fill="#121212"/>
+          <rect id="Rectangle_3264" data-name="Rectangle 3264" width="16.708" height="8.394" rx="3.305" transform="translate(20.885 24.716)" fill="none" stroke="#c28a94" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.734"/>
+          <ellipse id="Ellipse_862" data-name="Ellipse 862" cx="2.785" cy="2.798" rx="2.785" ry="2.798" transform="translate(22.278 26.115)" fill="#202020"/>
+          <ellipse id="Ellipse_863" data-name="Ellipse 863" cx="1.392" cy="1.399" rx="1.392" ry="1.399" transform="translate(23.67 27.514)" fill="#074297"/>
+          <ellipse id="Ellipse_864" data-name="Ellipse 864" cx="1.392" cy="1.399" rx="1.392" ry="1.399" transform="translate(45.484 27.396)" fill="#ffffb4"/>
+          <ellipse id="Ellipse_865" data-name="Ellipse 865" cx="1.856" cy="1.865" rx="1.856" ry="1.865" transform="translate(45.019 26.929)" fill="none" stroke="#c28a94" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.734"/>
+          <ellipse id="Ellipse_866" data-name="Ellipse 866" cx="1.154" cy="1.159" rx="1.154" ry="1.159" transform="translate(40.146 27.613)" fill="#323233" stroke="#c28a94" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.367"/>
+          <path id="Tracé_5855" data-name="Tracé 5855" d="M14.83,742.653a8.166,8.166,0,0,0-4.257,7.214v133.9a8.135,8.135,0,0,0,7.435,8.159,9.106,9.106,0,0,1-5.019-8.161V748.135a9.075,9.075,0,0,1,1.841-5.481Z" transform="translate(2.791 -721.285)" fill="rgba(241,242,244,0.35)"/>
+          <ellipse id="Ellipse_867" data-name="Ellipse 867" cx="0.464" cy="0.466" rx="0.464" ry="0.466" transform="translate(24.598 28.447)" fill="#1f346c"/>
+          <rect id="Rectangle_3265" data-name="Rectangle 3265" width="0.928" height="0.933" rx="0.464" transform="translate(24.134 28.913)" fill="rgba(63,112,164,0.49)"/>
+          <ellipse id="Ellipse_868" data-name="Ellipse 868" cx="1.624" cy="1.632" rx="1.624" ry="1.632" transform="translate(23.438 27.281)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.367"/>
+          <path id="Tracé_5859" data-name="Tracé 5859" d="M.7.006c.385,0,.7.147.7.327S1.085.659.7.658,0,.511,0,.331.314.005.7.006Z" transform="matrix(0.866, 0.5, -0.5, 0.866, 24.875, 27.674)" fill="rgba(63,112,164,0.49)"/>
+          <ellipse id="Ellipse_870" data-name="Ellipse 870" cx="2.321" cy="2.332" rx="2.321" ry="2.332" transform="translate(31.096 26.582)" fill="#202020"/>
+          <ellipse id="Ellipse_871" data-name="Ellipse 871" cx="1.392" cy="1.399" rx="1.392" ry="1.399" transform="translate(32.024 27.514)" fill="#074297"/>
+          <ellipse id="Ellipse_872" data-name="Ellipse 872" cx="0.464" cy="0.466" rx="0.464" ry="0.466" transform="translate(32.952 28.447)" fill="#1f346c"/>
+          <rect id="Rectangle_3266" data-name="Rectangle 3266" width="0.928" height="0.933" rx="0.464" transform="translate(32.488 28.913)" fill="rgba(63,112,164,0.49)"/>
+          <ellipse id="Ellipse_873" data-name="Ellipse 873" cx="1.624" cy="1.632" rx="1.624" ry="1.632" transform="translate(31.792 27.281)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.367"/>
+          <path id="Tracé_5860" data-name="Tracé 5860" d="M.7.006c.385,0,.7.147.7.327S1.085.659.7.658,0,.511,0,.331.314.005.7.006Z" transform="matrix(0.866, 0.5, -0.5, 0.866, 33.229, 27.674)" fill="rgba(63,112,164,0.49)"/>
+          <path id="Tracé_5856" data-name="Tracé 5856" d="M19.659,739.781a9.088,9.088,0,0,0-9.087,9.128v.933a9.088,9.088,0,0,1,9.087-9.128H76.768a9.086,9.086,0,0,1,9.085,9.128v-.933a9.086,9.086,0,0,0-9.085-9.128Z" transform="translate(2.791 -722.06)" fill="rgba(241,242,244,0.35)"/>
+          <path id="Tracé_5857" data-name="Tracé 5857" d="M20.43,744.922a4.663,4.663,0,0,0,0,9.327h.845a4.663,4.663,0,0,1,0-9.327Z" transform="translate(4.168 -720.672)" fill="rgba(241,242,244,0.45)"/>
+          <path id="Tracé_5858" data-name="Tracé 5858" d="M28.636,19.841a5.63,5.63,0,0,1,0,7.426,4.633,4.633,0,0,0,0-7.426Z" transform="translate(7.559 5.358)" fill="rgba(241,242,244,0.45)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
